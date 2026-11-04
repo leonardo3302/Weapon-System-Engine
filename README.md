@@ -1,8 +1,15 @@
 # WSE – Weapon System Engine
-WSE (Weapon System Engine) is a weapon system engine developed for Polytoria 2.0.
+WSE (Weapon System Engine) is a weapon system engine developed for Polytoria 2.0
 
-# Overview
 WSE is designed to provide a customizable and modular weapon system, offering different configurations and features to adapt its functionality to your project's needs.
+
+# Contents
+This project contains the source code and project files required to use the weapon engine in Polytoria. It may also contain meshes, audio, and other third-party assets used by the project.
 
 # Features
 - Customizable configurations
+  
+# Licence
+The original source code for Weapon System Engine is licensed under the MIT License.
+
+Important: The MIT License applies solely to the original source code created for this project. It does not apply to third-party resources or assets included or used in the project—such as meshes, textures, sounds, or other files—that are not owned by the author.
