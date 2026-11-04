@@ -23,4 +23,4 @@ This project contains the source code and project files required to use the weap
 # Licence
 The original source code for Weapon System Engine is licensed under the MIT License.
 
-Important: The MIT License applies solely to the original source code created for this project. It does not apply to third-party resources or assets included or used in the project—such as meshes, textures, sounds, or other files—that are not owned by the author.
+**Important:** The MIT License applies solely to the original source code created for this project. It does not apply to third-party resources or assets included or used in the project—such as meshes, textures, sounds, or other files that are not owned by the author.
