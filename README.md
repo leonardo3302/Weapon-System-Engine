@@ -10,7 +10,7 @@ This project contains the source code and project files required to use the weap
 - Customizable configurations
 
 # images
-![Imagen 1](PolytoriaScreenshot-20261103-080430.png)
+![Imagen 1](Images/PolytoriaScreenshot-20261103-080430.png)
 
 # Licence
 The original source code for Weapon System Engine is licensed under the MIT License.
