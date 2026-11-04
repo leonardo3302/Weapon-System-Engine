@@ -12,7 +12,7 @@ This project contains the source code and project files required to use the weap
 # Images
 <img src="Images/PolytoriaScreenshot-20261103-080430.png" width="900">
 
-<p align="center">
+<p align="Left">
   <img src="Images/PolytoriaScreenshot-20261103-080459.png" width="150">
   <img src="Images/PolytoriaScreenshot-20261103-080537.png" width="150">
   <img src="Images/PolytoriaScreenshot-20261103-080439.png" width="150">
