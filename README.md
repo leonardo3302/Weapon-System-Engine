@@ -10,7 +10,7 @@ This project contains the source code and project files required to use the weap
 - Customizable configurations
 
 # Images
-<img src="Images/PolytoriaScreenshot-20261103-080430.png" width="1000">
+<img src="Images/PolytoriaScreenshot-20261103-080430.png" width="900">
 
 <p align="center">
   <img src="Images/PolytoriaScreenshot-20261103-080459.png" width="150">
