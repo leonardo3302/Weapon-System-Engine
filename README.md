@@ -8,6 +8,8 @@ This project contains the source code and project files required to use the weap
 
 # Features
 - Customizable configurations
+- Support for animation meshes (Viewmodel)
+- Customization for holes in materials
 
 # Images
 <img src="Images/PolytoriaScreenshot-20261103-080430.png" width="900">
