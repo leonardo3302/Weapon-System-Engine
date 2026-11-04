@@ -15,8 +15,8 @@ This project contains the source code and project files required to use the weap
 ![Imagen 3](Images/PolytoriaScreenshot-20261103-080537.png)
 
 <p align="center">
-  <img src="imagen2.png" width="150">
-  <img src="imagen3.png" width="150">
+  <img src="Images/PolytoriaScreenshot-20261103-080459.png" width="150">
+  <img src="Images/PolytoriaScreenshot-20261103-080537.png" width="150">
 </p>
 
 # Licence
