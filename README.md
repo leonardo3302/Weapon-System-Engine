@@ -12,13 +12,26 @@ This project contains the source code and project files required to use the weap
 - Customization for holes in materials
 
 # Images
-<img src="Images/PolytoriaScreenshot-20261103-080430.png" width="900">
+<img src="Images/WSE 2026-11-04 212653.png" width="900">
 
 <p align="Left">
   <img src="Images/PolytoriaScreenshot-20261103-080459.png" width="150">
   <img src="Images/PolytoriaScreenshot-20261103-080537.png" width="150">
   <img src="Images/PolytoriaScreenshot-20261103-080439.png" width="150">
 </p>
+
+# FAQs
+**Q:** Can ViewModels be disabled?
+
+- **A:** YES! You can disable ViewModels in the module configuration: `WSEConfigModule > EnabledViewmodels = true/false`.
+
+**Q:** Will there be a version 2.1, and what will happen to version 2.0?
+
+- **A:** Yes! There will be a version 2.1. Version 2.0 will remain available for download. However, it will no longer receive regular updates, although minor fixes may still be released.
+
+**Q:** Can I try the weapon engine in polytoria?
+
+- **A:** Yes! You can try it here: [Weapon System Engine - Polytoria](https://polytoria.com/places/131033).
 
 # Licence
 The original source code and project files for Weapon System Engine, including the .ptmd archive file, are licensed under the MIT License.
