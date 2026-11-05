@@ -3,6 +3,8 @@ WSE (Weapon System Engine) is a open-source weapon engine developed for Polytori
 
 WSE is designed to provide a customizable and modular weapon system, offering different configurations and features to adapt its functionality to your project's needs.
 
+**Note:** Some features and configurations may change in future updates. Updates may also introduce unexpected bugs.
+
 # Contents
 This project contains the source code and project files required to use the weapon engine in Polytoria. It may also contain meshes, audio, and other third-party assets used by the project.
 
@@ -23,13 +25,13 @@ This project contains the source code and project files required to use the weap
 # FAQs
 **Q:** Can ViewModels be disabled?
 
-- **A:** YES! You can disable ViewModels in the module configuration: `WSEConfigModule > EnabledViewmodels = true/false`.
+- **A:** YES! You can disable ViewModels in the module configuration: `WSEConfigModule > EnabledViewmodels = true/false`
 
 **Q:** Will there be a version 2.1, and what will happen to version 2.0?
 
 - **A:** Yes! There will be a version 2.1. Version 2.0 will remain available for download. However, it will no longer receive regular updates, although minor fixes may still be released.
 
-**Q:** Can I try the weapon engine in polytoria?
+**Q:** Can I try the WSEngine in polytoria?
 
 - **A:** Yes! You can try it here: [Weapon System Engine - Polytoria](https://polytoria.com/places/131033).
 
