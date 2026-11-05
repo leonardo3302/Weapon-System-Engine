@@ -12,8 +12,10 @@ This project contains the source code and project files required to use the weap
 
 # Features
 - Customizable configurations
-- Support for animation meshes (Viewmodel)
-- Customization for holes in materials
+- 2D Dynamic Crosshair
+- Support for animated meshes (Viewmodels)
+- Customizable bullet hole effects on materials
+- Configurable Weapon Equip Time
 
 # Images
 <img src="Images/WSE 2026-11-04 212653.png" width="900">
