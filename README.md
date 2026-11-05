@@ -1,3 +1,5 @@
+<img src="Images/WSE-README.png" width="450">
+
 # WSE – Weapon System Engine
 WSE (Weapon System Engine) is an open-source weapon engine, built entirely from scratch since the release of Polytoria 2.0
 
