@@ -7,7 +7,7 @@ WSE is designed to provide a customizable and modular weapon system, offering di
 
 **Note:** 
 - Some features and configurations may change in future updates. Updates may also introduce unexpected bugs.
-- All updates will be announced on our official place: [WSE-UPDATES](https://polytoria.com/places/131033/updates)
+- All updates will be announced on our official place: [WSE-UPDATES - Polytoria](https://polytoria.com/places/131033/updates)
 
 # Contents
 This project contains the source code and project files required to use the weapon engine in Polytoria. It may also contain meshes, audio, and other third-party assets used by the project.
