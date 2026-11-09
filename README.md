@@ -35,7 +35,7 @@ This project contains the source code and project files required to use the weap
 
 **Q:** Will there be a version 2.1, and what will happen to version 2.0?
 
-- **A:** Yes! There will be a version 2.1. Version 2.0 will remain available for download. However, it will no longer receive regular updates, although minor fixes may still be released.
+- **A:** Yes! There will be a version 2.1. Version 2.0 will remain available for download. However, it will no longer receive regular updates, although minor fixes and optimizations may still be released.
 
 **Q:** Can I try the WSEngine in polytoria?
 
