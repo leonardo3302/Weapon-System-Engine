@@ -19,7 +19,7 @@ This project contains the source code and project files required to use the weap
 - Customizable bullet hole effects on materials
 - Configurable Weapon Equip Time
 
-# Images
+# Images/Screenshot
 <img src="Images/WSE 2026-11-04 212653.png" width="900">
 
 <p align="Left">
