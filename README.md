@@ -17,7 +17,6 @@ This project contains the source code and project files required to use the weap
 - 2D Dynamic Crosshair
 - Support for animated meshes (Viewmodels)
 - Customizable bullet hole effects on materials
-- Configurable Weapon Equip Time
 
 # Images/Screenshot
 <img src="Images/WSE 2026-11-04 212653.png" width="900">
@@ -27,6 +26,16 @@ This project contains the source code and project files required to use the weap
   <img src="Images/PolytoriaScreenshot-20261103-080537.png" width="150">
   <img src="Images/PolytoriaScreenshot-20261103-080439.png" width="150">
 </p>
+
+# Installation
+Follow these steps to install the .ptmd file:
+
+1. Download the `.ptmd` file from the `2.0` folder or the Releases page.
+2. Open your project in Polytoria Creator 2.0.
+3. Navigate to Model → Import.
+4. Locate the downloaded `.ptmd` file.
+5. Select the file and click Open.
+6. Wait for the import process to finish.
 
 # FAQs
 **Q:** Can ViewModels be disabled?
