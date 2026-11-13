@@ -51,6 +51,6 @@ Follow these steps to install the .ptmd file:
 - **A:** Yes! You can try it here: [Weapon System Engine - Polytoria](https://polytoria.com/places/131033).
 
 # Licence
-The original source code and project files for Weapon System Engine, including the .ptmd archive file, are licensed under the MIT License.
+The original source code and original project files for Weapon System Engine, including the .ptmd archive file, are licensed under the MIT License.
 
 **Important:** The MIT License applies solely to the original source code created for this project. It does not apply to third-party resources or assets included or used in the project—such as meshes, textures, sounds, or other files that are not owned by the author.
