@@ -36,7 +36,9 @@ Follow these steps to install the .ptmd file:
 3. Navigate to Model → Import.
 4. Locate the downloaded `.ptmd` file.
 5. Select the file and click Open.
-6. Wait for the import process to finish.
+6. Wait for the folder import process to finish.
+7. Go to the explorer, locate "WSEngine," right-click on it, and select "Detach Model."
+8. Open each folder labeled "Put In" and move its contents to their corresponding locations.
 
 # FAQs
 **Q:** Can ViewModels be disabled?
